@@ -6,9 +6,16 @@ layout: page
 
 <img src="/images/dengsiming.jpg" class="floatpic">
 
-Here is **Siming Deng (Larry Deng)**.<br>
+Here is **Jingyi Liang**.<br>
 
-I am a graduate student in the Department of [Electrical and Systems Engineering (ESE)](https://www.ese.upenn.edu/) at the [Penn Engineering](https://www.seas.upenn.edu/) of the **University of Pennsylvania**. Currently, I build **agentic AI tools and infrastructure** for iPhone hardware testing, spanning agent runtimes (multi-agent orchestration and tool use), on-device inference with **Apple MLX**, closed-loop test optimization, and **Vision Transformers** for distribution diagnosis. Broadly, my interests lie at the intersection of **AI infrastructure, applied ML, and hardware systems**. Prior to joining Penn, I gained valuable research experiences as a Research Assistant at Shenzhen University advised by [Dr. Jun Zhang](https://www.researchgate.net/profile/Jun_Zhang93). My work focused on **Nonparametric Statistics**, **Distortion Measurement Error Models**, and **Large Sample Theory**. I developed and analyzed advanced statistical methods, conducted large-scale simulations, and applied these techniques to real-world datasets, resulting in five SCI publications.<br>
+I hold a **Bachelor of Science in Statistics** from the **University of Sydney** and a **Master of Management (Finance)** from the **University of Melbourne**. My academic journey has been shaped by a broad interdisciplinary curiosity, spanning **mathematics, statistics, computer science, physics, economics, finance, psychology, and philosophy**.
+
+Professionally, I have gained experience in **business operations, financial research, and data-driven process optimisation**. My work has involved improving operational efficiency, structuring complex datasets, and applying analytical approaches to real-world business challenges.
+
+Beyond my professional experience, I have a strong interest in **financial markets, quantitative reasoning, and systems thinking**. I enjoy exploring market structures, price behaviour, and technical analysis to better understand uncertainty, risk, and decision-making. More recently, I have also been exploring **AI-assisted coding, automation, and digital design**, experimenting with emerging tools to bring my ideas to life.
+
+Broadly, my interests lie at the intersection of **quantitative reasoning, technology, and the humanities**. I value both analytical rigour and creative expression, and am particularly interested in how interdisciplinary perspectives can help us understand complex problems and develop practical solutions.
+
 
 ## Work Experience
 
