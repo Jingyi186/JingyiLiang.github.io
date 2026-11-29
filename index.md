@@ -4,7 +4,7 @@ layout: page
 
 # About Me
 
-<img src="/JingyiLiang.github.io/images/e806d7b1bdd6bafac66c1a5e143447b8.jpg" class="floatpic">
+<img src="/images/e806d7b1bdd6bafac66c1a5e143447b8.jpg" class="floatpic">
 
 Here is **Jingyi Liang**.<br>
 
