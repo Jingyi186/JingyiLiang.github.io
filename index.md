@@ -8,7 +8,7 @@ layout: page
 
 Here is **Jingyi Liang**.<br>
 
-I hold a **Bachelor of Science in Statistics** from the **University of Sydney** and a **Master of Management (Finance)** from the **University of Melbourne**. My academic journey has been shaped by a broad interdisciplinary curiosity, spanning **mathematics, statistics, computer science, physics, economics, finance, psychology, and philosophy**.
+I hold a **MASTER of Science in Statistics** from the **University of Sydney** and a **Master of Management (Finance)** from the **University of Melbourne**. My academic journey has been shaped by a broad interdisciplinary curiosity, spanning **mathematics, statistics, computer science, physics, economics, finance, psychology, and philosophy**.
 
 Professionally, I have gained experience in **business operations, financial research, and data-driven process optimisation**. My work has involved improving operational efficiency, structuring complex datasets, and applying analytical approaches to real-world business challenges.
 
