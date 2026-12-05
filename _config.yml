@@ -9,12 +9,12 @@ goatcounter:
   hostname: larrysimingdeng.github.io
 
 # Default social-share preview image (Open Graph / Twitter card). Lives in /images/.
-og_image: og-cover.jpg
+og_image: e806d7b1bdd6bafac66c1a5e143447b8.jpg
 
 # Owner/author information
 owner:
   name: Siming Deng
-  avatar: avatar.jpg
+  avatar: e806d7b1bdd6bafac66c1a5e143447b8.jpg
   email: siming_deng_stat@163.com
   github: LarrySimingDeng
   linkedin: larry-deng-317b92360
