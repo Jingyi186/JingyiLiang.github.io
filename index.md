@@ -18,66 +18,20 @@ Broadly, my interests lie at the intersection of **quantitative reasoning, techn
 
 
 ## Work Experience
-.jl-experience .jl-exp-item {
-  display: grid !important;
-  grid-template-columns: 112px 44px minmax(0, 1fr) !important;
-  column-gap: 16px !important;
-  align-items: stretch !important;
-}
 
-.jl-experience .jl-exp-date {
-  grid-column: 1 !important;
-  grid-row: 1 !important;
-  text-align: right !important;
-}
-
-.jl-experience .jl-exp-track {
-  grid-column: 2 !important;
-  grid-row: 1 !important;
-  display: flex !important;
-  position: relative !important;
-  justify-content: center !important;
-}
-
-.jl-experience .jl-exp-card {
-  grid-column: 3 !important;
-  grid-row: 1 !important;
-  margin: 0 !important;
-}
-
-@media (max-width: 600px) {
-  .jl-experience .jl-exp-item {
-    grid-template-columns: 28px minmax(0, 1fr) !important;
-  }
-
-  .jl-experience .jl-exp-date {
-    grid-column: 2 !important;
-    grid-row: 1 !important;
-    text-align: left !important;
-  }
-
-  .jl-experience .jl-exp-track {
-    grid-column: 1 !important;
-    grid-row: 1 / span 2 !important;
-  }
-
-  .jl-experience .jl-exp-card {
-    grid-column: 2 !important;
-    grid-row: 2 !important;
-  }
-}
-<style>
+<div markdown="0">
+<style type="text/css">
 .jl-experience { --navy:#123a72; --red:#9d1733; margin:24px 0 32px; container-type:inline-size; }
-.jl-exp-item { --accent:var(--navy); --halo:#e9eef5; --panel:#f8f9fc; --edge:#dfe5ee; display:grid; grid-template-columns:112px 44px minmax(0,1fr); gap:0 16px; position:relative; padding-bottom:26px; }
+.jl-exp-item { --accent:var(--navy); --halo:#e9eef5; --panel:#f8f9fc; --edge:#dfe5ee; display:grid !important; grid-template-columns:112px 44px minmax(0,1fr); gap:0 16px; position:relative; padding-bottom:26px; }
 .jl-exp-item:last-child { --accent:var(--red); --halo:#f6e9ed; --panel:#fdf9fa; --edge:#eadde1; padding-bottom:0; }
-.jl-exp-date { text-align:right; padding-top:8px; }
+.jl-exp-date { grid-column:1; grid-row:1; text-align:right; padding-top:8px; }
 .jl-exp-year { display:block; font: 400 27px/1.15 Georgia,serif; color:var(--accent); }
 .jl-exp-month { display:block; margin-top:7px; font-size:10px; letter-spacing:.7px; color:#737b86; text-transform:uppercase; }
-.jl-exp-track { position:relative; display:flex; justify-content:center; }
-.jl-exp-item:not(:last-child) .jl-exp-track::before { content:""; position:absolute; width:2px; left:50%; transform:translateX(-50%); top:23px; bottom:-49px; background:linear-gradient(180deg,#123a72,#9d1733); }
+.jl-exp-track { grid-column:2; grid-row:1; position:relative; display:flex; justify-content:center; }
+.jl-exp-item:not(:last-child) .jl-exp-track::before { content:""; position:absolute; width:2px; left:50%; transform:translateX(-50%); top:23px; bottom:-23px; background:linear-gradient(180deg,#123a72,#9d1733); }
 .jl-exp-node { box-sizing:border-box; position:relative; z-index:1; width:22px; height:22px; margin-top:12px; border:1.5px solid var(--accent); border-radius:50%; background:white; box-shadow:0 0 0 5px var(--halo); transition:transform .2s ease; }
 .jl-exp-node::after { content:""; position:absolute; inset:5px; background:var(--accent); border-radius:50%; }
-.jl-exp-card { position:relative; min-width:0; padding:20px 22px; border:1px solid var(--edge); border-radius:12px; background:var(--panel); transition:box-shadow .25s ease, transform .25s ease; }
+.jl-exp-card { grid-column:3; grid-row:1; position:relative; min-width:0; padding:20px 22px; border:1px solid var(--edge); border-radius:12px; background:var(--panel); transition:box-shadow .25s ease, transform .25s ease; }
 .jl-exp-card::before { content:""; position:absolute; left:-39px; top:22px; width:38px; height:1px; background:var(--accent); opacity:.4; }
 .jl-exp-item:hover .jl-exp-node { transform:scale(1.12); }
 .jl-exp-card:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(18,58,114,.08); }
@@ -90,11 +44,11 @@ Broadly, my interests lie at the intersection of **quantitative reasoning, techn
 .jl-exp-metric span { display:block; font-size:11px; line-height:1.45; color:#65758b; margin-top:4px; }
 @container (max-width:600px) {
   .jl-exp-item { grid-template-columns:28px minmax(0,1fr); gap:10px 14px; }
-  .jl-exp-date { grid-column:2; text-align:left; padding-top:0; }
+  .jl-exp-date { grid-column:2; grid-row:1; text-align:left; padding-top:0; }
   .jl-exp-year { font-size:24px; }
   .jl-exp-month { margin-top:3px; }
   .jl-exp-track { grid-column:1; grid-row:1 / span 2; }
-  .jl-exp-card { grid-column:2; padding:16px; }
+  .jl-exp-card { grid-column:2; grid-row:2; padding:16px; }
   .jl-exp-card::before { display:none; }
   .jl-exp-company { font-size:20px; }
   .jl-exp-metrics { gap:8px; }
@@ -104,8 +58,8 @@ Broadly, my interests lie at the intersection of **quantitative reasoning, techn
 @media (prefers-reduced-motion:reduce) { .jl-exp-card,.jl-exp-node { transition:none; transform:none!important; } }
 </style>
 
-<div class="jl-experience">
-  <article class="jl-exp-item">
+<div class="jl-experience" markdown="0">
+  <div class="jl-exp-item">
     <div class="jl-exp-date">
       <span class="jl-exp-year">2024–25</span>
       <span class="jl-exp-month">Jul. 2024 – Aug. 2025</span>
@@ -121,8 +75,8 @@ Broadly, my interests lie at the intersection of **quantitative reasoning, techn
         <div class="jl-exp-metric"><strong>3,000+</strong><span>Product records</span></div>
       </div>
     </div>
-  </article>
-  <article class="jl-exp-item">
+  </div>
+  <div class="jl-exp-item">
     <div class="jl-exp-date">
       <span class="jl-exp-year">2022</span>
       <span class="jl-exp-month">Jan. – Apr. 2022</span>
@@ -136,7 +90,8 @@ Broadly, my interests lie at the intersection of **quantitative reasoning, techn
         <div class="jl-exp-metric"><strong>30%</strong><span>Improvement in reporting accuracy</span></div>
       </div>
     </div>
-  </article>
+  </div>
+</div>
 </div>
 
 If you are interested in any aspect of me, I am always open to discussions and collaborations. Feel free to reach out to me at - siming_deng_stat [at] 163.com
