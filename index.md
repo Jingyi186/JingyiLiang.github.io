@@ -18,7 +18,54 @@ Broadly, my interests lie at the intersection of **quantitative reasoning, techn
 
 
 ## Work Experience
+.jl-experience .jl-exp-item {
+  display: grid !important;
+  grid-template-columns: 112px 44px minmax(0, 1fr) !important;
+  column-gap: 16px !important;
+  align-items: stretch !important;
+}
 
+.jl-experience .jl-exp-date {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  text-align: right !important;
+}
+
+.jl-experience .jl-exp-track {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  display: flex !important;
+  position: relative !important;
+  justify-content: center !important;
+}
+
+.jl-experience .jl-exp-card {
+  grid-column: 3 !important;
+  grid-row: 1 !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 600px) {
+  .jl-experience .jl-exp-item {
+    grid-template-columns: 28px minmax(0, 1fr) !important;
+  }
+
+  .jl-experience .jl-exp-date {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    text-align: left !important;
+  }
+
+  .jl-experience .jl-exp-track {
+    grid-column: 1 !important;
+    grid-row: 1 / span 2 !important;
+  }
+
+  .jl-experience .jl-exp-card {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+  }
+}
 <style>
 .jl-experience { --navy:#123a72; --red:#9d1733; margin:24px 0 32px; container-type:inline-size; }
 .jl-exp-item { --accent:var(--navy); --halo:#e9eef5; --panel:#f8f9fc; --edge:#dfe5ee; display:grid; grid-template-columns:112px 44px minmax(0,1fr); gap:0 16px; position:relative; padding-bottom:26px; }
