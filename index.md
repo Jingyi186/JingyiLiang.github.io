@@ -19,132 +19,78 @@ Broadly, my interests lie at the intersection of **quantitative reasoning, techn
 
 ## Work Experience
 
-<div class="timeline">
-  <div class="timeline-progress" id="timeline-progress"></div>
+<style>
+.jl-experience { --navy:#123a72; --red:#9d1733; margin:24px 0 32px; container-type:inline-size; }
+.jl-exp-item { --accent:var(--navy); --halo:#e9eef5; --panel:#f8f9fc; --edge:#dfe5ee; display:grid; grid-template-columns:112px 44px minmax(0,1fr); gap:0 16px; position:relative; padding-bottom:26px; }
+.jl-exp-item:last-child { --accent:var(--red); --halo:#f6e9ed; --panel:#fdf9fa; --edge:#eadde1; padding-bottom:0; }
+.jl-exp-date { text-align:right; padding-top:8px; }
+.jl-exp-year { display:block; font: 400 27px/1.15 Georgia,serif; color:var(--accent); }
+.jl-exp-month { display:block; margin-top:7px; font-size:10px; letter-spacing:.7px; color:#737b86; text-transform:uppercase; }
+.jl-exp-track { position:relative; display:flex; justify-content:center; }
+.jl-exp-item:not(:last-child) .jl-exp-track::before { content:""; position:absolute; width:2px; left:50%; transform:translateX(-50%); top:23px; bottom:-49px; background:linear-gradient(180deg,#123a72,#9d1733); }
+.jl-exp-node { box-sizing:border-box; position:relative; z-index:1; width:22px; height:22px; margin-top:12px; border:1.5px solid var(--accent); border-radius:50%; background:white; box-shadow:0 0 0 5px var(--halo); transition:transform .2s ease; }
+.jl-exp-node::after { content:""; position:absolute; inset:5px; background:var(--accent); border-radius:50%; }
+.jl-exp-card { position:relative; min-width:0; padding:20px 22px; border:1px solid var(--edge); border-radius:12px; background:var(--panel); transition:box-shadow .25s ease, transform .25s ease; }
+.jl-exp-card::before { content:""; position:absolute; left:-39px; top:22px; width:38px; height:1px; background:var(--accent); opacity:.4; }
+.jl-exp-item:hover .jl-exp-node { transform:scale(1.12); }
+.jl-exp-card:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(18,58,114,.08); }
+.jl-exp-company { font:600 23px/1.3 Georgia,serif; color:var(--navy); margin:0 0 5px; }
+.jl-exp-role { font-size:15px; font-weight:600; color:#414b5b; }
+.jl-exp-location { font-size:12px; color:#737b86; margin-top:4px; }
+.jl-exp-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; border-top:1px solid var(--edge); padding:14px 0 0; margin:16px 0 0; }
+.jl-exp-metrics--single { grid-template-columns:1fr; }
+.jl-exp-metric strong { display:block; font:600 26px/1.2 Georgia,serif; color:var(--accent); }
+.jl-exp-metric span { display:block; font-size:11px; line-height:1.45; color:#65758b; margin-top:4px; }
+@container (max-width:600px) {
+  .jl-exp-item { grid-template-columns:28px minmax(0,1fr); gap:10px 14px; }
+  .jl-exp-date { grid-column:2; text-align:left; padding-top:0; }
+  .jl-exp-year { font-size:24px; }
+  .jl-exp-month { margin-top:3px; }
+  .jl-exp-track { grid-column:1; grid-row:1 / span 2; }
+  .jl-exp-card { grid-column:2; padding:16px; }
+  .jl-exp-card::before { display:none; }
+  .jl-exp-company { font-size:20px; }
+  .jl-exp-metrics { gap:8px; }
+  .jl-exp-metric strong { font-size:21px; }
+}
+@container (max-width:360px) { .jl-exp-metrics { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce) { .jl-exp-card,.jl-exp-node { transition:none; transform:none!important; } }
+</style>
 
-  <div class="timeline-item timeline-item--current">
-    <div class="timeline-dot" style="background: #ffffff;">
-      <img src="/images/logo/apple.svg" alt="Apple">
+<div class="jl-experience">
+  <article class="jl-exp-item">
+    <div class="jl-exp-date">
+      <span class="jl-exp-year">2024–25</span>
+      <span class="jl-exp-month">Jul. 2024 – Aug. 2025</span>
     </div>
-    <div class="timeline-card">
-      <div class="timeline-header">
-        <div class="timeline-role">Software Engineer <span class="timeline-sep">|</span> <span class="timeline-company">Apple Inc.</span></div>
-        <span class="timeline-time">Jan. 2026 - Present</span>
-      </div>
-      <div class="timeline-details">
-        Developed AI agent tools for iPhone hardware testing, enhancing automated diagnostics workflows and improving large-scale test efficiency.
-      </div>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot" style="background: #ffffff;">
-      <img src="/images/logo/upenn.svg" alt="UPenn">
-    </div>
-    <div class="timeline-card">
-      <div class="timeline-header">
-        <div class="timeline-role">Research Assistant <span class="timeline-sep">|</span> <span class="timeline-company">University of Pennsylvania</span></div>
-        <span class="timeline-time">Nov. 2025 - Jan. 2026</span>
-      </div>
-      <div class="timeline-details">
-        ViT-driven image geolocation.
+    <div class="jl-exp-track" aria-hidden="true"><span class="jl-exp-node"></span></div>
+    <div class="jl-exp-card">
+      <div class="jl-exp-company">GMID Australia Pty Ltd</div>
+      <div class="jl-exp-role">Business Operations Assistant</div>
+      <div class="jl-exp-location">Melbourne, Australia</div>
+      <div class="jl-exp-metrics">
+        <div class="jl-exp-metric"><strong>80%</strong><span>Invoice time reduction</span></div>
+        <div class="jl-exp-metric"><strong>70%</strong><span>SKU turnaround reduction</span></div>
+        <div class="jl-exp-metric"><strong>3,000+</strong><span>Product records</span></div>
       </div>
     </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot" style="background: #ffffff;">
-      <img src="/images/logo/sf.svg" alt="SF Express">
+  </article>
+  <article class="jl-exp-item">
+    <div class="jl-exp-date">
+      <span class="jl-exp-year">2022</span>
+      <span class="jl-exp-month">Jan. – Apr. 2022</span>
     </div>
-    <div class="timeline-card">
-      <div class="timeline-header">
-        <div class="timeline-role">Software Engineer <span class="timeline-sep">|</span> <span class="timeline-company">SF Express</span></div>
-        <span class="timeline-time">May. 2025 - Jul. 2025</span>
-      </div>
-      <div class="timeline-details">
-        Delivered microservice modules for the order management system.
-      </div>
-    </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot" style="background: #ffffff;">
-      <img src="/images/logo/boc.svg" alt="Bank of China">
-    </div>
-    <div class="timeline-card">
-      <div class="timeline-header">
-        <div class="timeline-role">Software Engineer <span class="timeline-sep">|</span> <span class="timeline-company">Bank of China</span></div>
-        <span class="timeline-time">Jul. 2024 - Sep. 2024</span>
-      </div>
-      <div class="timeline-details">
-        Involved in the deployment and fine-tuning of large language models in internal banking systems.
+    <div class="jl-exp-track" aria-hidden="true"><span class="jl-exp-node"></span></div>
+    <div class="jl-exp-card">
+      <div class="jl-exp-company">Industrial Securities</div>
+      <div class="jl-exp-role">Investment Banking Intern</div>
+      <div class="jl-exp-location">Shanghai, China</div>
+      <div class="jl-exp-metrics jl-exp-metrics--single">
+        <div class="jl-exp-metric"><strong>30%</strong><span>Improvement in reporting accuracy</span></div>
       </div>
     </div>
-  </div>
-
-  <div class="timeline-item">
-    <div class="timeline-dot" style="background: #ffffff;">
-      <img src="/images/logo/szu.svg" alt="Shenzhen University">
-    </div>
-    <div class="timeline-card">
-      <div class="timeline-header">
-        <div class="timeline-role">Research Assistant <span class="timeline-sep">|</span> <span class="timeline-company"><a href="https://bdsc.szu.edu.cn/">Big Data Institute, Shenzhen University</a></span></div>
-        <span class="timeline-time">2023 - 2024</span>
-      </div>
-      <div class="timeline-details">
-        Supervised by Distinguished Professor <a href="https://dblp.org/pid/h/JoshuaZhexueHuang.html">Joshua Zhexue Huang</a>. Carried out optimizations on data processing and clustering algorithms by leveraging distributed approximate computing techniques.
-      </div>
-    </div>
-  </div>
-
+  </article>
 </div>
-
-<script>
-(function() {
-  var timelineProgress = document.getElementById('timeline-progress');
-  var timeline = document.querySelector('.timeline');
-  if (!timelineProgress || !timeline) return;
-
-  var items = timeline.querySelectorAll('.timeline-item');
-
-  // IntersectionObserver for in-view class
-  if ('IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
-        }
-      });
-    }, { rootMargin: '0px 0px -15% 0px' });
-
-    items.forEach(function(item, idx) {
-      if (idx < 3) {
-        // Reveal first 3 immediately on load (still gets the stagger transition)
-        item.classList.add('in-view');
-      } else {
-        observer.observe(item);
-      }
-    });
-  } else {
-    items.forEach(function(item) { item.classList.add('in-view'); });
-  }
-
-  // Scroll progress bar
-  window.addEventListener('scroll', function() {
-    var rect = timeline.getBoundingClientRect();
-    var totalHeight = timeline.offsetHeight;
-    var windowH = window.innerHeight;
-    var lineTop = 30;
-    var lineBottom = 30;
-    var lineHeight = totalHeight - lineTop - lineBottom;
-
-    if (rect.top < windowH && rect.bottom > 0) {
-      var scrolled = Math.min(1, Math.max(0, (windowH - rect.top - lineTop) / (totalHeight - lineTop + windowH * 0.4)));
-      timelineProgress.style.height = Math.min(scrolled * lineHeight, lineHeight) + 'px';
-    }
-  }, { passive: true });
-})();
-</script>
 
 If you are interested in any aspect of me, I am always open to discussions and collaborations. Feel free to reach out to me at - siming_deng_stat [at] 163.com
 
