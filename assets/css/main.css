@@ -5123,3 +5123,113 @@ hr {
     transform: none;
   }
 }
+
+
+/* ==========================================
+   GLOBAL RED & BLUE BREATHING LIGHT
+   ========================================== */
+
+html::before,
+html::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 35vw;
+  pointer-events: none;
+  z-index: 999;
+  will-change: opacity, transform;
+}
+
+/* Sydney Red — Left */
+
+html::before {
+  left: 0;
+  background: radial-gradient(
+    ellipse at left center,
+    rgba(200, 0, 45, 0.28) 0%,
+    rgba(200, 0, 45, 0.10) 35%,
+    transparent 75%
+  );
+
+  animation: jl-red-breath 8s ease-in-out infinite;
+}
+
+/* Melbourne Blue — Right */
+
+html::after {
+  right: 0;
+  background: radial-gradient(
+    ellipse at right center,
+    rgba(18, 70, 160, 0.32) 0%,
+    rgba(18, 70, 160, 0.12) 35%,
+    transparent 75%
+  );
+
+  animation: jl-blue-breath 8s ease-in-out infinite;
+}
+
+/* Red breathing animation */
+
+@keyframes jl-red-breath {
+  0%, 100% {
+    opacity: 0.95;
+    transform: scaleX(1);
+  }
+
+  50% {
+    opacity: 0.15;
+    transform: scaleX(0.85);
+  }
+}
+
+/* Blue breathing animation */
+
+@keyframes jl-blue-breath {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scaleX(0.85);
+  }
+
+  50% {
+    opacity: 0.95;
+    transform: scaleX(1);
+  }
+}
+
+/* Dark mode */
+
+:root[data-theme="dark"]::before {
+  background: radial-gradient(
+    ellipse at left center,
+    rgba(255, 25, 80, 0.25),
+    transparent 75%
+  );
+}
+
+:root[data-theme="dark"]::after {
+  background: radial-gradient(
+    ellipse at right center,
+    rgba(45, 120, 255, 0.30),
+    transparent 75%
+  );
+}
+
+/* Mobile adaptation */
+
+@media (max-width: 768px) {
+  html::before,
+  html::after {
+    width: 22vw;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html::before,
+  html::after {
+    animation: none;
+    opacity: 0.25;
+  }
+}
