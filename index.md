@@ -154,29 +154,31 @@ If you are interested in any aspect of me, I am always open to discussions and c
     </div>
   </div>
 
-  <!-- 03. Statistics & Data Analytics -->
-  <div class="publication-card">
-    <div class="publication-thumb">
+<!-- 03. Statistics & Data Analytics -->
+<div class="publication-card">
+  <div class="publication-thumb">
+    <a href="{{ '/images/projects/cyclistic.html' | relative_url }}" target="_blank" rel="noopener noreferrer">
       <img src="{{ '/images/cyclistic.png' | relative_url }}" alt="Cyclistic Tableau Dashboard">
+    </a>
+  </div>
+  <div class="publication-info">
+    <div class="publication-authors">
+      <strong class="author-highlight">Statistics & Data Analytics</strong>
     </div>
-    <div class="publication-info">
-      <div class="publication-authors">
-        <strong class="author-highlight">Statistics & Data Analytics</strong>
-      </div>
-      <div class="publication-title">
-      <a href="{{ '/projects/cyclistic.html' | relative_url }}" target="_blank" rel="noopener noreferrer">Cyclistic: How Does a Bike-Share Navigate Speedy Success?</a>
-      </div>
-      <div class="publication-details">
-        Analysing rider behaviour to develop data-driven membership conversion strategies through customer segmentation and interactive visualisation.
-      </div>
-      <div class="publication-conference">
-        Google Data Analytics · Case Study
-      </div>
-      <div class="publication-details">
-        Data Cleaning · Tableau · Business Analytics
-      </div>
+    <div class="publication-title">
+      <a href="{{ '/images/projects/cyclistic.html' | relative_url }}" target="_blank" rel="noopener noreferrer">Cyclistic: How Does a Bike-Share Navigate Speedy Success?</a>
+    </div>
+    <div class="publication-details">
+      Analysing rider behaviour to develop data-driven membership conversion strategies through customer segmentation and interactive visualisation.
+    </div>
+    <div class="publication-conference">
+      Google Data Analytics · Case Study
+    </div>
+    <div class="publication-details">
+      Data Cleaning · Tableau · Business Analytics
     </div>
   </div>
+</div>
 
   <!-- 04. Technology & Digital Design -->
   <div class="publication-card">
