@@ -11,16 +11,15 @@ goatcounter:
 # Default social-share preview image (Open Graph / Twitter card). Lives in /images/.
 og_image: e806d7b1bdd6bafac66c1a5e143447b8.jpg
 
-# Owner/author information
-owner:
-  name: Siming Deng
-  avatar: e806d7b1bdd6bafac66c1a5e143447b8.jpg
-  email: siming_deng_stat@163.com
-  github: LarrySimingDeng
-  linkedin: larry-deng-317b92360
-  scholar: https://scholar.google.com/citations?hl=en&user=aKyLtgsAAAAJ
-  researchgate: https://www.researchgate.net/profile/Siming-Deng-3
+# Owner/author information  
 
+owner:
+  name: Jingyi Liang
+  avatar: e806d7b1bdd6bafac66c1a5e143447b8.jpg
+  email: realskycity@gmail.com
+  github: Jingyi186
+  linkedin: jingyi-liang-00a719313
+  
 # https://search.google.com/search-console/ownership
 google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
 
@@ -28,8 +27,6 @@ google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
 links:
   - title: About Me
     url: /
-  - title: Publications
-    url: /publications/
   - title: Beyond Research
     url: /hobbies/
 
