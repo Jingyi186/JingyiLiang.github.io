@@ -100,92 +100,105 @@ If you are interested in any aspect of me, I am always open to discussions and c
 
 ---
 
-## Publications
+## Selected Projects
+
+*Exploring the intersection of statistics, finance, technology and business.*
 
 <div class="publications-grid">
 
+  <!-- 01. Supply Chain & Operations -->
   <div class="publication-card">
     <div class="publication-thumb">
-      <img src="/images/papers/paper1.svg" alt="Innovative covariance-based framework">
-      <a href="https://www.tandfonline.com/doi/abs/10.1080/03610918.2026.2635000" class="publication-overlay" target="_blank" rel="noopener">
-        <span>View Paper</span>
-      </a>
+      <img src="{{ '/images/supply-chain.png' | relative_url }}" alt="Supply Chain Network Design">
     </div>
     <div class="publication-info">
-      <div class="publication-title">
-        <a href="https://www.tandfonline.com/doi/abs/10.1080/03610918.2026.2635000" target="_blank" rel="noopener">Innovative covariance-based framework: symmetry assessment and exponentiality testing under multiplicative distortion measurement Errors</a>
+      <div class="publication-authors">
+        <strong class="author-highlight">Supply Chain & Operations</strong>
       </div>
-      <div class="publication-authors"><strong class="author-highlight">Siming Deng</strong>, Jun Zhang, Jiongtao Zhong</div>
-      <div class="publication-conference"><span class="pub-venue">Communications in Statistics - Simulation and Computation, 2026</span> <a href="https://www.tandfonline.com/doi/abs/10.1080/03610918.2026.2635000" target="_blank">[paper]</a></div>
-      <div class="publication-details">SCI, first author</div>
+      <div class="publication-title">
+        Sustainable Supply Chain Redesign: Coles vs. Woolworths
+      </div>
+      <div class="publication-details">
+        Exploring distribution efficiency, supply chain network design and carbon emissions.
+      </div>
+      <div class="publication-conference">
+        University of Melbourne · Academic Project
+      </div>
+      <div class="publication-details">
+        Network Design · Logistics · Sustainability
+      </div>
     </div>
   </div>
 
+  <!-- 02. Finance & Investment -->
   <div class="publication-card">
     <div class="publication-thumb">
-      <img src="/images/papers/paper2.svg" alt="A New Logarithmic Multiplicative Distortion">
-      <a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.11708" class="publication-overlay" target="_blank" rel="noopener">
-        <span>View Paper</span>
-      </a>
+      <img src="{{ '/images/finance.png' | relative_url }}" alt="Financial Risk and Insurance">
     </div>
     <div class="publication-info">
-      <div class="publication-title">
-        <a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.11708" target="_blank" rel="noopener">A New Logarithmic Multiplicative Distortion for Correlation Analysis</a>
+      <div class="publication-authors">
+        <strong class="author-highlight">Finance & Investment</strong>
       </div>
-      <div class="publication-authors"><strong class="author-highlight">Siming Deng</strong>, Jun Zhang</div>
-      <div class="publication-conference"><span class="pub-venue">Statistical Analysis and Data Mining, 2024</span> <a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.11708" target="_blank">[paper]</a></div>
-      <div class="publication-details">SCI, JCR: Q1, first author, Top Cited Article - WILEY 2025</div>
+      <div class="publication-title">
+        TAL Insurance — Protecting Gig Economy Workers
+      </div>
+      <div class="publication-details">
+        An interdisciplinary project exploring insurance protection for workers in the gig economy.
+      </div>
+      <div class="publication-conference">
+        University of Sydney · 2021
+      </div>
+      <div class="publication-details">
+        Insurance · Risk · Business Research
+      </div>
     </div>
   </div>
 
+  <!-- 03. Statistics & Data Analytics -->
   <div class="publication-card">
     <div class="publication-thumb">
-      <img src="/images/papers/paper3.svg" alt="A Revisit to Pearson Correlation Coefficient">
-      <a href="https://www.tandfonline.com/doi/full/10.1080/03610918.2024.2333352" class="publication-overlay" target="_blank" rel="noopener">
-        <span>View Paper</span>
-      </a>
+      <img src="{{ '/images/cyclistic.png' | relative_url }}" alt="Cyclistic Tableau Dashboard">
     </div>
     <div class="publication-info">
-      <div class="publication-title">
-        <a href="https://www.tandfonline.com/doi/full/10.1080/03610918.2024.2333352" target="_blank" rel="noopener">A Revisit to Pearson Correlation Coefficient under Multiplicative Distortions</a>
+      <div class="publication-authors">
+        <strong class="author-highlight">Statistics & Data Analytics</strong>
       </div>
-      <div class="publication-authors"><strong class="author-highlight">Siming Deng</strong>, Jun Zhang, Yingcong Huang, Jiongtao Zhong & Xiaozhen Yang</div>
-      <div class="publication-conference"><span class="pub-venue">Communications in Statistics - Simulation and Computation, 2024</span> <a href="https://www.tandfonline.com/doi/full/10.1080/03610918.2024.2333352" target="_blank">[paper]</a></div>
-      <div class="publication-details">SCI, first author, Highly Cited Paper - Web of Science</div>
+      <div class="publication-title">
+        Cyclistic: How Does a Bike-Share Navigate Speedy Success?
+      </div>
+      <div class="publication-details">
+        Analysing rider behaviour to develop data-driven membership conversion strategies through customer segmentation and interactive visualisation.
+      </div>
+      <div class="publication-conference">
+        Google Data Analytics · Case Study
+      </div>
+      <div class="publication-details">
+        Data Cleaning · Tableau · Business Analytics
+      </div>
     </div>
   </div>
 
+  <!-- 04. Technology & Digital Design -->
   <div class="publication-card">
     <div class="publication-thumb">
-      <img src="/images/papers/paper4.svg" alt="Covariance Ratio under Multiplicative Distortion">
-      <a href="https://www.tandfonline.com/doi/full/10.1080/03610926.2023.2295240" class="publication-overlay" target="_blank" rel="noopener">
-        <span>View Paper</span>
-      </a>
+      <img src="{{ '/images/web-design.png' | relative_url }}" alt="Personal Website Development">
     </div>
     <div class="publication-info">
-      <div class="publication-title">
-        <a href="https://www.tandfonline.com/doi/full/10.1080/03610926.2023.2295240" target="_blank" rel="noopener">Covariance Ratio under Multiplicative Distortion Measurement Errors</a>
+      <div class="publication-authors">
+        <strong class="author-highlight">Technology & Digital Design</strong>
       </div>
-      <div class="publication-authors">Jiongtao Zhong, <strong class="author-highlight">Siming Deng</strong>, Jun Zhang & Zhenghui Feng</div>
-      <div class="publication-conference"><span class="pub-venue">Communications in Statistics - Theory and Methods, 2023</span> <a href="https://www.tandfonline.com/doi/full/10.1080/03610926.2023.2295240" target="_blank">[paper]</a></div>
-      <div class="publication-details">SCI, 2nd-author</div>
-    </div>
-  </div>
-
-  <div class="publication-card">
-    <div class="publication-thumb">
-      <img src="/images/papers/paper5.svg" alt="Estimation of Correlation Coefficient">
-      <a href="https://www.tandfonline.com/doi/full/10.1080/03610926.2023.2288794" class="publication-overlay" target="_blank" rel="noopener">
-        <span>View Paper</span>
-      </a>
-    </div>
-    <div class="publication-info">
       <div class="publication-title">
-        <a href="https://www.tandfonline.com/doi/full/10.1080/03610926.2023.2288794" target="_blank" rel="noopener">Estimation of Correlation Coefficient with Monotone Transformation and Multiplicative Distortions</a>
+        Personal Website Design & Development
       </div>
-      <div class="publication-authors">Jun Zhang, Xuan Yu, <strong class="author-highlight">Siming Deng</strong>, Jiongtao Zhong, Yisheng Zhou & Bingqing Lin</div>
-      <div class="publication-conference"><span class="pub-venue">Communications in Statistics - Theory and Methods, 2023</span> <a href="https://www.tandfonline.com/doi/full/10.1080/03610926.2023.2288794" target="_blank">[paper]</a></div>
-      <div class="publication-details">SCI, 3rd-author</div>
+      <div class="publication-details">
+        Customising and developing a personal portfolio website using web technologies and AI-assisted coding.
+      </div>
+      <div class="publication-conference">
+        Independent Project
+      </div>
+      <div class="publication-details">
+        HTML · CSS · Jekyll · GitHub Pages
+      </div>
     </div>
   </div>
 
@@ -212,6 +225,22 @@ If you are interested in any aspect of me, I am always open to discussions and c
   }
 })();
 </script>
+
+
+---
+
+## Research Interests
+
+- ML Systems & AI Infrastructure
+- Efficient & On-Device Inference (Apple MLX, [SGLang](https://github.com/sgl-project/sglang)<a class="sgl-badge" href="https://github.com/sgl-project/sglang" target="_blank" rel="noopener noreferrer" aria-label="SGLang on GitHub (opens in a new tab)" title="SGLang on GitHub"><img src="/images/sglang-mark.svg" alt="SGLang logo" width="22" height="25" loading="lazy"></a>)
+- Agentic AI (multi-agent orchestration & tool use)
+- Machine Learning
+- Nonparametric Statistics
+
+I currently work at the intersection of **AI infrastructure and applied ML**, building agent runtimes and optimizing LLM inference.
+
+Previously, my research centered on **nonparametric statistics** and **measurement-error modeling**, unobservable-variable estimation under multiplicative distortion frameworks, where I developed calibration methods and simulation studies to improve correlation-coefficient estimation in complex industrial settings, resulting in five SCI publications.
+<img src="/images/sunset.jpg">
 
 ---
 
