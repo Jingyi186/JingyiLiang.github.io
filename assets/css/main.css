@@ -5125,111 +5125,182 @@ hr {
 }
 
 
+
 /* ==========================================
-   GLOBAL RED & BLUE BREATHING LIGHT
+   JINGYI — AMBIENT GLASS DESIGN V2
    ========================================== */
+
+/* Full-screen background */
+
+html {
+  min-height: 100%;
+  background: #f5f6fa !important;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0 !important;
+  background: transparent !important;
+  isolation: isolate;
+}
+
+/* Red and blue ambient lighting */
 
 html::before,
 html::after {
   content: "";
   position: fixed;
-  top: 0;
-  bottom: 0;
-  width: 35vw;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
-  z-index: 999;
-  will-change: opacity, transform;
+  z-index: -1;
+  will-change: opacity;
 }
 
-/* Sydney Red — Left */
+/* Sydney red */
 
 html::before {
-  left: 0;
   background: radial-gradient(
-    ellipse at left center,
-    rgba(200, 0, 45, 0.28) 0%,
-    rgba(200, 0, 45, 0.10) 35%,
-    transparent 75%
+    ellipse at 0% 40%,
+    rgba(195, 0, 48, 0.38) 0%,
+    rgba(195, 0, 48, 0.16) 28%,
+    transparent 65%
   );
 
-  animation: jl-red-breath 8s ease-in-out infinite;
+  animation: jl-ambient-red 8s ease-in-out infinite;
 }
 
-/* Melbourne Blue — Right */
+/* Melbourne blue */
 
 html::after {
-  right: 0;
   background: radial-gradient(
-    ellipse at right center,
-    rgba(18, 70, 160, 0.32) 0%,
-    rgba(18, 70, 160, 0.12) 35%,
-    transparent 75%
+    ellipse at 100% 60%,
+    rgba(18, 65, 145, 0.40) 0%,
+    rgba(18, 65, 145, 0.18) 28%,
+    transparent 65%
   );
 
-  animation: jl-blue-breath 8s ease-in-out infinite;
+  animation: jl-ambient-blue 8s ease-in-out infinite;
 }
 
-/* Red breathing animation */
-
-@keyframes jl-red-breath {
+@keyframes jl-ambient-red {
   0%, 100% {
-    opacity: 0.95;
-    transform: scaleX(1);
+    opacity: 1;
   }
 
   50% {
-    opacity: 0.15;
-    transform: scaleX(0.85);
+    opacity: 0.25;
   }
 }
 
-/* Blue breathing animation */
-
-@keyframes jl-blue-breath {
+@keyframes jl-ambient-blue {
   0%, 100% {
-    opacity: 0.15;
-    transform: scaleX(0.85);
+    opacity: 0.25;
   }
 
   50% {
-    opacity: 0.95;
-    transform: scaleX(1);
+    opacity: 1;
   }
+}
+
+/* Navigation area */
+
+.header-sticky-wrapper {
+  margin-bottom: 0 !important;
+}
+
+/* Space between navigation and content */
+
+#main {
+  box-sizing: border-box;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 48px auto 60px !important;
+  padding: 0 28px !important;
+  background: transparent !important;
+}
+
+/* Rounded glass content panel */
+
+#main > article {
+  box-sizing: border-box;
+  float: none !important;
+  display: block !important;
+
+  width: 100% !important;
+  max-width: 1100px !important;
+
+  margin: 0 auto !important;
+  padding: 40px 44px !important;
+
+  background: rgba(255, 255, 255, 0.78) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 24px !important;
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+
+  box-shadow:
+    0 8px 40px rgba(18, 38, 75, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+/* Keep inner content transparent */
+
+#main > article > .article-wrap {
+  background: transparent !important;
 }
 
 /* Dark mode */
 
-:root[data-theme="dark"]::before {
+html[data-theme="dark"] {
+  background: #101522 !important;
+}
+
+html[data-theme="dark"]::before {
   background: radial-gradient(
     ellipse at left center,
-    rgba(255, 25, 80, 0.25),
-    transparent 75%
+    rgba(220, 15, 65, 0.32),
+    transparent 65%
   );
 }
 
-:root[data-theme="dark"]::after {
+html[data-theme="dark"]::after {
   background: radial-gradient(
     ellipse at right center,
-    rgba(45, 120, 255, 0.30),
-    transparent 75%
+    rgba(35, 100, 240, 0.38),
+    transparent 65%
   );
 }
 
-/* Mobile adaptation */
+[data-theme="dark"] #main > article {
+  background: rgba(19, 25, 39, 0.80) !important;
+  border-color: rgba(255, 255, 255, 0.10);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Mobile layout */
 
 @media (max-width: 768px) {
-  html::before,
-  html::after {
-    width: 22vw;
+  #main {
+    margin: 26px auto 40px !important;
+    padding: 0 14px !important;
+  }
+
+  #main > article {
+    padding: 26px 20px !important;
+    border-radius: 18px !important;
   }
 }
 
-/* Accessibility */
+/* Reduced motion */
 
 @media (prefers-reduced-motion: reduce) {
   html::before,
   html::after {
-    animation: none;
-    opacity: 0.25;
+    animation: none !important;
+    opacity: 0.6;
   }
 }
