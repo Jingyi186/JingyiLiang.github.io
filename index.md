@@ -166,7 +166,9 @@ If you are interested in any aspect of me, I am always open to discussions and c
       <strong class="author-highlight">Statistics & Data Analytics</strong>
     </div>
     <div class="publication-title">
-      <a href="{{ '/images/projects/cyclistic.html' | relative_url }}" target="_blank" rel="noopener noreferrer">Cyclistic: How Does a Bike-Share Navigate Speedy Success?</a>
+    
+<a href="{{ '/images/projects/cyclistic.html' | relative_url }}" target="_blank" rel="noopener noreferrer">Cyclistic: How Does a Bike-Share Navigate Speedy Success?</a>
+
     </div>
     <div class="publication-details">
       Analysing rider behaviour to develop data-driven membership conversion strategies through customer segmentation and interactive visualisation.
