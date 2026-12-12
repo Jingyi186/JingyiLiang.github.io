@@ -1,92 +1,220 @@
+
 ---
 layout: page
 permalink: /hobbies/index.html
-title: Beyond Research
+title: Beyond Work
 ---
 
-<div class="hobbies-pinterest-container">
+<style>
+.lifestyle-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
 
-<div class="hobby-section" markdown="1">
+.lifestyle-intro {
+  padding: 25px 0 35px;
+  line-height: 1.9;
+  font-size: 16px;
+}
 
-## Personal Photos
+.lifestyle-section {
+  margin-bottom: 55px;
+}
 
-<div class="third">
-  <div class="image-container">
-    <a href="/images/hobbies/dsm2.jpg" class="image-popup">
-      <img src="/images/hobbies/dsm2.jpg" alt="Siming's personal photo">
+.lifestyle-section h2 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  letter-spacing: -0.5px;
+}
+
+.lifestyle-description {
+  line-height: 1.85;
+  margin-bottom: 24px;
+}
+
+.lifestyle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.lifestyle-card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.05);
+}
+
+.lifestyle-card a {
+  display: block;
+  overflow: hidden;
+}
+
+.lifestyle-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.lifestyle-card:hover img {
+  transform: scale(1.035);
+}
+
+.lifestyle-caption {
+  padding: 16px 20px;
+}
+
+.lifestyle-caption-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.lifestyle-caption-subtitle {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.music-showcase {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.music-showcase img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.lifestyle-quote {
+  text-align: center;
+  padding: 35px 20px;
+  margin: 40px 0;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.7;
+  border-top: 1px solid rgba(128,128,128,0.2);
+  border-bottom: 1px solid rgba(128,128,128,0.2);
+}
+
+@media (max-width: 600px) {
+  .lifestyle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lifestyle-card img {
+    height: auto;
+  }
+
+  .lifestyle-quote {
+    font-size: 19px;
+  }
+}
+</style>
+
+<div class="lifestyle-container">
+
+<div class="lifestyle-intro" markdown="1">
+
+## A Life Beyond Work
+
+Beyond numbers, analytical thinking, and professional pursuits, I have a deep appreciation for aesthetics, design, and creative expression.
+
+I enjoy exploring the intersection of logic and imagination — finding beauty in everyday details, transforming ideas into tangible creations, and expressing emotions through different artistic mediums.
+
+For me, creativity is not simply a hobby. It is a way of observing, interpreting, and experiencing the world.
+
+</div>
+
+<div class="lifestyle-section" markdown="1">
+
+## A Personal Glimpse
+
+<div class="lifestyle-description">
+I appreciate understated elegance, thoughtful details, and the beauty of ordinary moments. My personal aesthetic is a reflection of how I see the world — intentional, curious, and quietly expressive.
+</div>
+
+<div class="lifestyle-grid">
+
+  <div class="lifestyle-card">
+    <a href="/images/lifestyle/personal-photo1.jpg" class="image-popup">
+      <img src="/images/lifestyle/personal-photo1.jpg" alt="Personal photograph" loading="lazy">
     </a>
   </div>
-  <div class="image-container">
-    <a href="/images/hobbies/dsm3.jpg" class="image-popup">
-      <img src="/images/hobbies/dsm3.jpg" alt="Siming at the Forbidden City in Beijing">
+
+  <div class="lifestyle-card">
+    <a href="/images/lifestyle/personal-photo2.jpg" class="image-popup">
+      <img src="/images/lifestyle/personal-photo2.jpg" alt="Personal lifestyle photograph" loading="lazy">
     </a>
-    <div class="image-caption">
-      <div class="caption-title">Forbidden City, Beijing</div>
+  </div>
+
+</div>
+
+</div>
+
+<div class="lifestyle-section" markdown="1">
+
+## The Art of Making
+
+<div class="lifestyle-description">
+I have always been drawn to the process of turning imagination into something tangible. Designing and crafting jewelry allows me to explore the interplay of color, texture, proportion, and form. From selecting materials to refining the smallest details, I enjoy creating pieces that carry a sense of individuality and personal meaning.
+</div>
+
+<div class="lifestyle-grid">
+
+  <div class="lifestyle-card">
+    <a href="/images/lifestyle/jewelry-making.jpg" class="image-popup">
+      <img src="/images/lifestyle/jewelry-making.jpg" alt="Handcrafted jewelry design" loading="lazy">
+    </a>
+    <div class="lifestyle-caption">
+      <div class="lifestyle-caption-title">Jewelry Design</div>
+      <div class="lifestyle-caption-subtitle">
+        An exploration of materials, textures, and aesthetics.
+      </div>
     </div>
   </div>
-  <div class="image-container">
-    <a href="/images/hobbies/dsm4.jpg" class="image-popup">
-      <img src="/images/hobbies/dsm4.jpg" alt="Siming's personal photo">
+
+  <div class="lifestyle-card">
+    <a href="/images/lifestyle/necklace-making.jpg" class="image-popup">
+      <img src="/images/lifestyle/necklace-making.jpg" alt="Handcrafted necklace" loading="lazy">
     </a>
-  </div>
-</div>
-
-</div>
-
-<div class="hobby-section cooking-section" markdown="1">
-
-## Possibly the World's Best Amateur Chef
-
-<div class="cooking-text-card">
-Every meal is an opportunity to create, taste, and share.
-</div>
-
-<div class="cooking-gallery">
-  <div class="cooking-featured">
-    <a href="/images/hobbies/Dish1.jpg" class="image-popup">
-      <img src="/images/hobbies/Dish1.jpg" alt="Siming's signature dish">
-    </a>
-  </div>
-  <div class="cooking-grid">
-    <div class="cooking-item">
-      <a href="/images/hobbies/Dish2.jpg" class="image-popup">
-        <img src="/images/hobbies/Dish2.jpg" alt="Homemade meal by Siming">
-      </a>
-    </div>
-    <div class="cooking-item">
-      <a href="/images/hobbies/Dish3.jpg" class="image-popup">
-        <img src="/images/hobbies/Dish3.jpg" alt="Culinary creation by Siming">
-      </a>
+    <div class="lifestyle-caption">
+      <div class="lifestyle-caption-title">Necklace Making</div>
+      <div class="lifestyle-caption-subtitle">
+        Where imagination takes a tangible form.
+      </div>
     </div>
   </div>
-</div>
 
-</div>
-
-<div class="hobby-section" markdown="1">
-
-## Passion for the Blues: My Guitar Journey
-
-Beyond academia and AI innovation, you'll find me lost in the soulful rhythms of the blues. For me, the guitar isn't just an instrument — it's a bridge between logic and emotion, a medium to channel life's raw, unfiltered energy. I've spent countless evenings with fingers dancing across the fretboard, honing the perfect bend or riff until my mom practically dragged me out for dinner. To me, blues is more than music; it's a storytelling language where every note carries joy, struggle, and resilience.
-
-My musical heroes are legends who pioneered the genre: <span class="artist-name">B.B. King</span>'s soulful improvisation, <span class="artist-name">Eric Clapton</span>'s blues-rock mastery, and <span class="artist-name">John Mayer</span>'s modern reinvention. Their influence resonates in my playing—whether I'm jamming the blues' foundational 12-bar shuffle or experimenting with ambient textures.
-
-<div class="hobby-quote">
-"Life isn't just about hitting the right notes in code; it's about finding harmony between mind and soul."
 </div>
 
 </div>
 
-<div class="hobby-section guitar-showcase" markdown="1">
+<div class="lifestyle-section" markdown="1">
 
-<p class="guitar-tagline">My guitar, my life. My guitar, my wife :)</p>
+## Music as a Creative Language
 
-<div class="guitar-image-container">
-  <a href="/images/hobbies/guitar.jpg" class="image-popup">
-    <img src="/images/hobbies/guitar.jpg" alt="Martin OM28 acoustic guitar and Fender American Professional II">
+<div class="lifestyle-description">
+Music production is another space where my analytical and artistic sides meet. I am fascinated by how melodies, rhythms, harmonies, and sonic textures can be arranged to create an emotional experience.
+
+Whether experimenting with sounds, developing musical ideas, or shaping an atmosphere, I find joy in the process of creating something that cannot always be expressed through words.
+</div>
+
+<div class="music-showcase">
+  <a href="/images/lifestyle/music-production.jpg" class="image-popup">
+    <img src="/images/lifestyle/music-production.jpg" alt="Music production and creative process" loading="lazy">
   </a>
 </div>
 
 </div>
 
-</div><!-- End hobbies-pinterest-container -->
+<div class="lifestyle-quote">
+"Logic shapes how I understand the world.<br>
+Aesthetics shapes how I experience it."
+</div>
+
+</div>
+
