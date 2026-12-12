@@ -139,14 +139,14 @@ I appreciate understated elegance, thoughtful details, and the beauty of ordinar
 <div class="lifestyle-grid">
 
   <div class="lifestyle-card">
-    <a href="/images/lifestyle/personal-photo1.jpg" class="image-popup">
-      <img src="/images/lifestyle/personal-photo1.jpg" alt="Personal photograph" loading="lazy">
+    <a href="{{ site.baseurl }}/images/lifestyle/personal-photo1.jpg" class="image-popup">
+      <img src="{{ site.baseurl }}/images/lifestyle/personal-photo1.jpg" alt="Personal photograph" loading="lazy">
     </a>
   </div>
 
   <div class="lifestyle-card">
-    <a href="/images/lifestyle/personal-photo2.jpg" class="image-popup">
-      <img src="/images/lifestyle/personal-photo2.jpg" alt="Personal lifestyle photograph" loading="lazy">
+    <a href="{{ site.baseurl }}/images/lifestyle/personal-photo2.jpg" class="image-popup">
+      <img src="{{ site.baseurl }}/images/lifestyle/personal-photo2.jpg" alt="Personal lifestyle photograph" loading="lazy">
     </a>
   </div>
 
@@ -165,8 +165,8 @@ I have always been drawn to the process of turning imagination into something ta
 <div class="lifestyle-grid">
 
   <div class="lifestyle-card">
-    <a href="/images/lifestyle/jewelry-making.jpg" class="image-popup">
-      <img src="/images/lifestyle/jewelry-making.jpg" alt="Handcrafted jewelry design" loading="lazy">
+    <a href="{{ site.baseurl }}/images/lifestyle/jewelry-making.jpg" class="image-popup">
+      <img src="{{ site.baseurl }}/images/lifestyle/jewelry-making.jpg" alt="Handcrafted jewelry design" loading="lazy">
     </a>
     <div class="lifestyle-caption">
       <div class="lifestyle-caption-title">Jewelry Design</div>
@@ -177,8 +177,8 @@ I have always been drawn to the process of turning imagination into something ta
   </div>
 
   <div class="lifestyle-card">
-    <a href="/images/lifestyle/necklace-making.jpg" class="image-popup">
-      <img src="/images/lifestyle/necklace-making.jpg" alt="Handcrafted necklace" loading="lazy">
+    <a href="{{ site.baseurl }}/images/lifestyle/necklace-making.jpg" class="image-popup">
+      <img src="{{ site.baseurl }}/images/lifestyle/necklace-making.jpg" alt="Handcrafted necklace" loading="lazy">
     </a>
     <div class="lifestyle-caption">
       <div class="lifestyle-caption-title">Necklace Making</div>
@@ -203,8 +203,8 @@ Whether experimenting with sounds, developing musical ideas, or shaping an atmos
 </div>
 
 <div class="music-showcase">
-  <a href="/images/lifestyle/music-production.jpg" class="image-popup">
-    <img src="/images/lifestyle/music-production.jpg" alt="Music production and creative process" loading="lazy">
+  <a href="{{ site.baseurl }}/images/lifestyle/music-production.jpg" class="image-popup">
+    <img src="{{ site.baseurl }}/images/lifestyle/music-production.jpg" alt="Music production and creative process" loading="lazy">
   </a>
 </div>
 
