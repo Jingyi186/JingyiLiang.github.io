@@ -1,4 +1,3 @@
-
 ---
 layout: page
 permalink: /lifestyle.html
