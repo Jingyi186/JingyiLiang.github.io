@@ -1,7 +1,7 @@
 
 ---
 layout: page
-permalink: /hobbies/
+permalink: /lifestyle.html
 title: Beyond Work
 ---
 
