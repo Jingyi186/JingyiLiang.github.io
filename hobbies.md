@@ -124,6 +124,8 @@ Beyond numbers, analytical thinking, and professional pursuits, I have a deep ap
 
 I enjoy exploring the intersection of logic and imagination — finding beauty in everyday details, transforming ideas into tangible creations, and expressing emotions through different artistic mediums.
 
+This website itself reflects that philosophy. Inspired by the colours of my two universities, its dynamic red-and-blue design symbolises personal growth, the courage to transcend boundaries, and the pursuit of new possibilities.
+
 For me, creativity is not simply a hobby. It is a way of observing, interpreting, and experiencing the world.
 
 </div>
